@@ -28,14 +28,7 @@ The calculation to estimate the number of displaced individuals per ton of carbo
 [Kaczan, D. J., & Orgill-Meyer, J. (2020). The impact of climate change on migration: a synthesis of recent empirical insights. Climatic Change, 158(3), 281-300.](https://link.springer.com/article/10.1007/s10584-019-02560-0)
 
 ### Missing Impact: 
-The IPCC has a VERY HIGH CONFIDENCE for the following impacts of global warming, which are currently not implemented in the plugin. Please open a PR if you find a credible source for quantifying this. 
-
-1. Climate-related illnesses
-1. premature deaths
-1. malnutrition in all its forms
-1. threats to mental health and well-being are increasing
-1. Conflicts
-
+The IPCC has a VERY HIGH CONFIDENCE for many issues, currently not adressed within this plugin. See issues for inspiration for contributions.
 Source: [IPCC Report](https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-7/ch07.html#footnote-001)
 
 ## Comparison
