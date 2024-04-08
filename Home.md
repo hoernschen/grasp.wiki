@@ -3,11 +3,26 @@ Welcome to the grasp wiki!
 Here, you can find the documentation for the individual returns from this plugin. The Plugin itself is separated into two different categories:   
 
 ## **Impact**
-This category is focused on the delivering more insights into how emissions impact our global society. Many of those
+This category is focused on the delivering more insights into how emissions impact our global society. Many of those are currently not acknowledged and hard to grasp when developing software, therefore we want to shed light into a dark chapter of our society, of which vulnerable groups are under heavy pressure.
 
 ### **Social Cost of Carbon**
-> The Social Cost of Carbon (SCC) aims to quantify the economic costs associated with one additional ton of carbon dioxide emissions, encapsulating the net societal impacts such as health issues, environmental degradation, and economic disruptions caused by climate change. By assigning a monetary value to the damages from CO2 emissions, the SCC serves as a critical tool for policymakers and stakeholders to evaluate the effectiveness of climate policies, guide regulatory actions, and prioritize investments in mitigation and adaptation strategies. Essentially, it translates the complex, long-term consequences of climate change into a tangible, economic metric that informs decision-making processes aimed at reducing carbon emissions and mitigating global warming's adverse effects. The practice of taking this specific metric into consideration is called internalizing externalized costs or factors, is a crucial factor for enabling individuals or organizations to understand the implications of they doing.<br />
-> **Usage within this Plugin:** This Plugin chose the 1.5 degrees Celsius target as a basis which aligns with international climate goals, such as those outlined in the Paris Agreement. Limiting global warming to 1.5 degrees Celsius is considered crucial to preventing the most catastrophic effects of climate change, including extreme weather events, significant loss of biodiversity, and substantial risks to global food security and water supply. Therefore, we did not wanted to use the highes possible number, but reflect not only what leaders all over the world already agreed on, but also on a scientific backed goal of avoiding so called tipping points.<br />
+The Social Cost of Carbon (SCC) aims to quantify the economic costs associated with one additional ton of carbon dioxide emissions, encapsulating the net societal impacts such as health issues, environmental degradation, and economic disruptions caused by climate change. By assigning a monetary value to the damages from CO2 emissions, the SCC serves as a critical tool for policymakers and stakeholders to evaluate the effectiveness of climate policies, guide regulatory actions, and prioritize investments in mitigation and adaptation strategies. Essentially, it translates the complex, long-term consequences of climate change into a tangible, economic metric that informs decision-making processes aimed at reducing carbon emissions and mitigating global warming's adverse effects. The practice of taking this specific metric into consideration is called internalizing externalized costs or factors, and is a crucial factor for enabling individuals or organizations to evaluate investments with this additional cost. Interestingly, the SCC increases massively over the years, which in our case are 2020, 2025 and 2050 underlining the crucial aspect that avoiding carbon now is way cheaper than later.<br />
+**Usage within this Plugin:** This Plugin chose the 1.5 degrees Celsius target as a basis which aligns with international climate goals, such as those outlined in the Paris Agreement. Limiting global warming to 1.5 degrees Celsius is considered crucial to preventing the most catastrophic effects of climate change, including extreme weather events, significant loss of biodiversity, and substantial risks to global food security and water supply. Therefore, we did not wanted to use the highest possible number, but reflect not only what leaders all over the world already agreed on, but also on a scientific backed goal of avoiding so called tipping points.<br />
+
+Social cost of carbon (2019$/tCO2):
+
+| Scenario    | 2020 | 2025 | 2050 |
+|-------------|------|------|------|
+| T < 1.5 °C  | 3,557| 4,185|16,552|
+
+Percentage increases:
+- From 2020 to 2025: 17.66%
+- From 2020 to 2050: 365.34%
+- From 2025 to 2050: 295.51%
+
+
+
+
 > [Source](https://www.pnas.org/doi/abs/10.1073/pnas.2312030121): Barrage, L., & Nordhaus, W. (2024). Policies, projections, and the social cost of carbon: results from the DICE-2023 model. Proceedings of the National Academy of Sciences, 121(13), e2312030121.
 
 ### **Premature death** due to the climate crisis
